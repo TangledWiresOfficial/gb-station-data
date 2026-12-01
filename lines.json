@@ -151,6 +151,15 @@
       "tfl"
     ]
   },
+  "swanageRailway": {
+    "displayName": "Swanage Railway",
+    "colour": "#005f22",
+    "category": "heritage",
+    "tocs": [
+      "swanageRailway"
+    ]
+
+  },
   "weaver": {
     "displayName": "Weaver Line",
     "colour": "#823a62",
